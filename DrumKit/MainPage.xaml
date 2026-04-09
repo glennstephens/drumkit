@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="DrumKit.MainPage"
+    Title="DrumKit"
+    BackgroundColor="{StaticResource BackgroundColor}">
+
+    <Grid
+        RowDefinitions="Auto,*"
+        Padding="16,24,16,16">
+
+        <!-- ── Header ─────────────────────────────────────────────── -->
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="4"
+            Margin="0,0,0,20">
+
+            <Label
+                Text="🥁  DRUM KIT"
+                FontSize="30"
+                FontAttributes="Bold"
+                TextColor="{StaticResource HeaderTextColor}"
+                HorizontalOptions="Center"
+                CharacterSpacing="4" />
+
+            <Label
+                Text="TAP A PAD TO PLAY"
+                FontSize="11"
+                TextColor="{StaticResource SubtitleTextColor}"
+                HorizontalOptions="Center"
+                CharacterSpacing="3" />
+
+        </VerticalStackLayout>
+
+        <!-- ── Drum Pad Grid (3 columns × 3 rows) ────────────────── -->
+        <Grid
+            Grid.Row="1"
+            RowDefinitions="*,*,*"
+            ColumnDefinitions="*,*,*"
+            ColumnSpacing="10"
+            RowSpacing="10">
+
+            <!-- Row 0 · Cymbals / Hi-Hats -->
+            <Button
+                Grid.Row="0" Grid.Column="0"
+                Text="CRASH"
+                CommandParameter="crash"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#8E44AD"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <Button
+                Grid.Row="0" Grid.Column="1"
+                Text="HI-HAT&#10;OPEN"
+                CommandParameter="hihat_open"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#D35400"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <Button
+                Grid.Row="0" Grid.Column="2"
+                Text="HI-HAT&#10;CLOSED"
+                CommandParameter="hihat_closed"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#F39C12"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <!-- Row 1 · Toms -->
+            <Button
+                Grid.Row="1" Grid.Column="0"
+                Text="TOM 1"
+                CommandParameter="tom1"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#2980B9"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <Button
+                Grid.Row="1" Grid.Column="1"
+                Text="TOM 2"
+                CommandParameter="tom2"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#1ABC9C"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <Button
+                Grid.Row="1" Grid.Column="2"
+                Text="FLOOR&#10;TOM"
+                CommandParameter="floor_tom"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#16A085"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <!-- Row 2 · Main drums -->
+            <Button
+                Grid.Row="2" Grid.Column="0"
+                Text="SNARE"
+                CommandParameter="snare"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#27AE60"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+            <Button
+                Grid.Row="2" Grid.Column="1"
+                Text="KICK"
+                CommandParameter="kick"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#C0392B"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="22" />
+
+            <Button
+                Grid.Row="2" Grid.Column="2"
+                Text="RIDE"
+                CommandParameter="ride"
+                Clicked="OnDrumPadClicked"
+                BackgroundColor="#7F8C8D"
+                TextColor="White"
+                CornerRadius="14"
+                FontAttributes="Bold"
+                FontSize="15" />
+
+        </Grid>
+
+    </Grid>
+
+</ContentPage>

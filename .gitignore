@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+*.user
+.vs/
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# MAUI iOS / Mac Catalyst artefacts
+*.app/
+*.ipa
+*.xcarchive/
+*.dSYM/
+GeneratedCode/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
