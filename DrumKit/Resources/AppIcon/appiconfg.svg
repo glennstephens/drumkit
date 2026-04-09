@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Drum pad icon for the foreground layer -->
+  <ellipse cx="256" cy="256" rx="200" ry="90" fill="#C0392B" opacity="0.9"/>
+  <ellipse cx="256" cy="256" rx="200" ry="90" fill="none" stroke="#E74C3C" stroke-width="12"/>
+  <!-- Drumsticks cross -->
+  <line x1="150" y1="140" x2="340" y2="330" stroke="#F5DEB3" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="146" cy="136" r="20" fill="#F5DEB3"/>
+  <line x1="362" y1="140" x2="172" y2="330" stroke="#F5DEB3" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="366" cy="136" r="20" fill="#F5DEB3"/>
+</svg>
